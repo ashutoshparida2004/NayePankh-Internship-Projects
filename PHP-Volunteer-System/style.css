@@ -1,0 +1,79 @@
+.navcolo{
+    background-color: #2a313d;
+}
+
+.background{
+    background-color: black ;
+    min-height: 100vh;
+    text-align: center;
+}
+.form-container{
+    background-image: url(image.png);
+    background-size: cover;
+    background-color: aliceblue;
+    margin: 50px auto;
+    width: 600px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.form-container input{
+    width: 70%;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid black;
+}
+.heading{
+    color: white;
+    text-align: center;
+    
+}
+.form-container button{
+  background-color: black;
+  height: 50px;
+  width: 150px;
+  border-radius: 8px;
+  color: white;
+}
+.alertbox{
+    height: 50px;
+  width: 100%;
+  border-radius: 8px;
+  color: white;
+  background-color: green;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+}
+
+.info-container{
+    background-color:hwb(103 0% 78%) ;
+    margin: 50px auto;
+    width: 600px;
+    margin-bottom: 50px;
+    padding: 30px;
+    height: 250px;
+    text-align: center;
+    border-radius: 8px;
+}
+.para{
+    color: white;
+}
+.info-container a {background-color: white;
+  height: 50px;
+  width: 220px;
+  border-radius: 8px;
+  color: black;
+  text-align: center;
+  padding: 10px;
+}
+.joinus-container{
+    background-color: aliceblue;
+    margin: 50px auto;
+    width: 600px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+}
